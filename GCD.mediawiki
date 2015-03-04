@@ -1,2 +1,4 @@
 dispatch queue分成以下三种：<br>
 # 运行在主线程的Main queue，通过dispatch_get_main_queue获取。
+可以看出，dispatch_get_main_queue也是一种dispatch_queue_t。
+#并行队列global dispatch queue，通过dispatch_get_global_queue获取，由系统创建三个不同优先级的dispatch queue。并行队列的执行顺序与其加入队列的顺序相同。
