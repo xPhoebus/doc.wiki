@@ -1,1 +1,2 @@
-[[扩展示例 | http://onevcat.com/2014/08/notification-today-widget/]]
+#[[扩展示例 | http://onevcat.com/2014/08/notification-today-widget/]]
+#[[新特性 | http://www.cocoachina.com/special/ios8/]]
