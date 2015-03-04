@@ -1,4 +1,4 @@
-[使用 GCD|http://blog.devtang.com/blog/2012/02/22/use-gcd/]
+[[使用 GCD|http://blog.devtang.com/blog/2012/02/22/use-gcd/]]
 
 dispatch queue分成以下三种：<br>
 # 运行在主线程的Main queue，通过dispatch_get_main_queue获取。<br>可以看出，dispatch_get_main_queue也是一种dispatch_queue_t。
