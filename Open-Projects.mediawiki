@@ -1,1 +1,1 @@
-#[[iPhone word process || http://iphone.svn.wordpress.org/trunk]]
+#[[http://iphone.svn.wordpress.org/trunk||iPhone word process]]
