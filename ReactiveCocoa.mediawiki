@@ -29,3 +29,19 @@ RAC(self, email) = self.emailField.rac_textSignal;
         self.self.userNameField.text = viewModel;
     }];
 </pre>
+给 UIButton 添加 enabled 条件
+<pre>
+RACSignal *emailValidSignal = [RACObserve(self, email) map:^id(NSString *email) {
+    return @([email isValidEmail]);
+}];
+
+@weakify(self);
+    bt.rac_command = [[RACCommand alloc] initWithEnabled:emailValidSignal signalBlock:^RACSignal*(id _) {
+        NSLog(@"button was pressed!  %@", self_weak_.email);
+        return [RACSignal empty];
+}];
+</ore>
+也可以单独设置控件的 enabled 属性
+<pre>
+RAC(bt, enabled) = emailValidSignal;
+</ore>
