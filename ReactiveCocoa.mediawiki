@@ -1,4 +1,4 @@
-#响应 UIButton
+响应 UIButton
 包含的头文件
 <pre>
 #import "UIButton+RACCommandSupport.h"
@@ -12,7 +12,7 @@ bt.rac_command = [[RACCommand alloc] initWithSignalBlock:^(id _) {
             return [RACSignal empty];
         }];
 </pre>
-#把一个 UITextField 的 text 绑定到一个 NSString *的属性上
+把一个 UITextField 的 text 绑定到一个 NSString *的属性上
 <pre>
 头文件 及 属性定义
 #import "RACSubscriptingAssignmentTrampoline.h"
@@ -20,4 +20,12 @@ bt.rac_command = [[RACCommand alloc] initWithSignalBlock:^(id _) {
 @property (nonatomic, strong) NSString      *email;
 绑定
 RAC(self, email) = self.emailField.rac_textSignal;
+</pre>
+监听某个属性的改变
+<pre>
+    @weakify(self);
+    [RACObserve(self, email) subscribeNext:^(NSString *viewModel) {
+        @strongify(self);
+        self.self.userNameField.text = viewModel;
+    }];
 </pre>
