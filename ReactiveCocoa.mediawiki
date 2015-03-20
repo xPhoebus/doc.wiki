@@ -12,3 +12,14 @@ bt.rac_command = [[RACCommand alloc] initWithSignalBlock:^(id _) {
             return [RACSignal empty];
         }];
 </pre>
+#把一个 UITextField 的 text 绑定到一个 NSString *的属性上
+<pre>
+头文件 及 属性定义
+#import "RACSubscriptingAssignmentTrampoline.h"
+@property (nonatomic, strong) UITextField   *emailField;
+@property (nonatomic, strong) NSString      *email;
+</pre>
+RAC(self, email) = self.emailField.rac_textSignal;
+<pre>
+
+</pre>
