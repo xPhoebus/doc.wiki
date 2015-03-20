@@ -45,7 +45,7 @@ RACSignal *emailValidSignal = [RACObserve(self, email) map:^id(NSString *email) 
 也可以单独设置控件的 enabled 属性
 <pre>
 RAC(bt, enabled) = emailValidSignal;
-</ore>
+</pre>
 主动执行一个命令
 <pre>
 RACCommand *command = [[RACCommand alloc] initWithSignalBlock:^RACSignal *(id input) {
