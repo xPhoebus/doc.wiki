@@ -49,8 +49,9 @@ RAC(bt, enabled) = emailValidSignal;
 主动执行一个命令
 <pre>
 RACCommand *command = [[RACCommand alloc] initWithSignalBlock:^RACSignal *(id input) {
-    NSLog(@"button was pressed!  %@", self_weak_.email);
+    NSLog(@"Input value is  %@", input);
     return [RACSignal empty];
 }];
 
+[command execute:@"text"];
 </pre>
