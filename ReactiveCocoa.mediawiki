@@ -36,7 +36,8 @@ RACSignal *emailValidSignal = [RACObserve(self, email) map:^id(NSString *email) 
 }];
 
 @weakify(self);
-    bt.rac_command = [[RACCommand alloc] initWithEnabled:emailValidSignal signalBlock:^RACSignal*(id _) {
+    bt.rac_command = [[RACCommand alloc] initWithEnabled:emailValidSignal
+                                             signalBlock:^RACSignal*(id _) {
         NSLog(@"button was pressed!  %@", self_weak_.email);
         return [RACSignal empty];
 }];
@@ -45,3 +46,11 @@ RACSignal *emailValidSignal = [RACObserve(self, email) map:^id(NSString *email) 
 <pre>
 RAC(bt, enabled) = emailValidSignal;
 </ore>
+主动执行一个命令
+<pre>
+RACCommand *command = [[RACCommand alloc] initWithSignalBlock:^RACSignal *(id input) {
+    NSLog(@"button was pressed!  %@", self_weak_.email);
+    return [RACSignal empty];
+}];
+
+</pre>
