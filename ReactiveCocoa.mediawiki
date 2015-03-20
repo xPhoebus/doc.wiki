@@ -41,7 +41,7 @@ RACSignal *emailValidSignal = [RACObserve(self, email) map:^id(NSString *email) 
         NSLog(@"button was pressed!  %@", self_weak_.email);
         return [RACSignal empty];
 }];
-</ore>
+</pre>
 也可以单独设置控件的 enabled 属性
 <pre>
 RAC(bt, enabled) = emailValidSignal;
