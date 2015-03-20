@@ -1,5 +1,5 @@
 #BeeFramework
 #nimbus
 #PonyDebugger
-#ReactiveCocoa
+#[[ReactiveCocoa]]
 #XMPPFramework
