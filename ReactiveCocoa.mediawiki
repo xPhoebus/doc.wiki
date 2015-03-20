@@ -1,0 +1,14 @@
+#响应 UIButton
+包含的头文件
+<pre>
+#import "UIButton+RACCommandSupport.h"
+#import "RACCommand.h"
+#import "RACSignal.h"
+</pre>
+为 UIButton 添加响应消息
+<pre>
+bt.rac_command = [[RACCommand alloc] initWithSignalBlock:^(id _) {
+            NSLog(@"button was pressed!");
+            return [RACSignal empty];
+        }];
+</pre>
