@@ -18,8 +18,6 @@ bt.rac_command = [[RACCommand alloc] initWithSignalBlock:^(id _) {
 #import "RACSubscriptingAssignmentTrampoline.h"
 @property (nonatomic, strong) UITextField   *emailField;
 @property (nonatomic, strong) NSString      *email;
-</pre>
+绑定
 RAC(self, email) = self.emailField.rac_textSignal;
-<pre>
-
 </pre>
