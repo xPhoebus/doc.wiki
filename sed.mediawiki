@@ -1,4 +1,4 @@
 #修改当前目录下的文件名<br>for i in *; do t=`echo $i |  sed -s 's/WIN\_//'`; mv $i $t; done
 #直接修改变量中的字符<br>_X=Win_test<br>_X=${_X/Win_/xxxx-}<br>echo $_X
 #新版批量改名<br>for i in *; do mv $i ${i/WIN_/}; done
-#[http://blog.sina.com.cn/s/blog_755da697010120li.html | 转帖 linux中对shell变量内容的修改和替换]
+#[http://blog.sina.com.cn/s/blog_755da697010120li.html 转帖 linux中对shell变量内容的修改和替换]
