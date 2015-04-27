@@ -1,1 +1,2 @@
 #修改当前目录下的文件名<br>for i in *; do t=`echo $i |  sed -s 's/WIN\_//'`; mv $i $t; done
+#直接修改变量中的字符<br>set _T=Win_test<br>_T=${_T/Win\_/xxxx-}<br>echo $_T
