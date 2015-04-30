@@ -1,2 +1,4 @@
+git push origin HEAD:refs/for/liuyq
+
 #branch
 ##获取远程分支<br>git checkout -b locoal_branch origin/remote_branch
