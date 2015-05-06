@@ -1,3 +1,4 @@
+<pre>
 if [ $# -eq 0 ]; then
   echo Usage : checkout.sh target_folder
   exit -1
@@ -26,4 +27,4 @@ git clone ssh://liuyq@review.eff.com:29418/WIN_Skins && scp -p -P 29418 liuyq@re
 
 for i in *; do mv $i ${i//WIN_/}; done
 for i in *; do pushd $i; git checkout -b work origin/work; popd; done
-
+</pre>
