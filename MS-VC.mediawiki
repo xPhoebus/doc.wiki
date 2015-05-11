@@ -1,2 +1,3 @@
 #[[wchar_t函数与普通字符串函数的对应]]
 #把一个宏的值输出成字符串<br>#define _STR(_X_)  #_X_<br> #define (_X_) _STR(_X_)<br>STR(_LINE_)  // 会把当前行转换成字符串
+#[[C宏技巧]]
