@@ -1,4 +1,6 @@
-git push origin HEAD:refs/for/liuyq
-
 #branch
 ##获取远程分支<br>git checkout -b locoal_branch origin/remote_branch
+#gerrit合并后不能push
+##先运行<br>git commit --amend
+##然后再puhs
+#gerrit 的 push<br>git push origin HEAD:refs/for/liuyq
