@@ -1,1 +1,2 @@
 #[[dump文件的分析]]
+#符号文件示例<br>c:\pdb;srv*d:\symcache*http://msdl.microsoft.com/download/symbols
