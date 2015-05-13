@@ -1,2 +1,5 @@
 #[[dump文件的分析]]
 #符号文件示例<br>c:\pdb;srv*d:\symcache*http://msdl.microsoft.com/download/symbols
+#处理 C++ EH exception
+##使用 SXE eh，使 windbg 可以捕获 C++ 异常
+##中断后使用 .exr -1 查看
