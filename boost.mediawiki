@@ -3,3 +3,4 @@
 ##运行 bootstrap.sh
 ##运行<br>b2 install --prefix=PREFIX<br>安装b2到PREFIX目录，把 PREFIX/bin加到PATH中
 ##源码根目录，运行<br>b2 --build-dir=build-directory
+##b2 --install --prefix=/Volumes/Worksapce/OpenProjects/boosts/output/osx/boost_1_57_0-i
