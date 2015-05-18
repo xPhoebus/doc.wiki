@@ -2,3 +2,4 @@
 #直接修改变量中的字符<br>_X=Win_test<br>_X=${_X//Win_/xxxx-}<br>echo $_X<br>_X后一个/只替换第一个，两个//则替换全部
 #新版批量改名<br>for i in *; do mv $i ${i//WIN_/}; done
 #[http://blog.sina.com.cn/s/blog_755da697010120li.html 转帖 linux中对shell变量内容的修改和替换]
+#把文件中的 \r\n 换成 \n<br>cat xxx.txt | tr '\r\n' '\n'
