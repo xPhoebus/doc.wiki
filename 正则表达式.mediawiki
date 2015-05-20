@@ -1,1 +1,5 @@
 #VC IDE 中的正则表达式<br>https://msdn.microsoft.com/zh-cn/library/2k3te2cs.aspx
+#示例
+##class CIqSUCToMUCHistory : 换成 class CIqSUCToMUCHistory2 :
+##class[ ]{[^2]+}[ ]\:
+##class \12 :
