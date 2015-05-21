@@ -1,2 +1,2 @@
-#把一个宏的值输出成字符串<br>#define _STR(_X_)  #_X_<br> #define (_X_) _STR(_X_)<br>STR(_LINE_)  // 会把当前行转换成字符串
+#把一个宏的值输出成字符串<br>#define _STR(_X_)  #_X_<br> #define STR(_X_) _STR(_X_)<br>STR(_LINE_)  // 会把当前行转换成字符串
 #生成匿名变量<br>#define   ___ANONYMOUS1(type, var, line)   type   var##line<br>#define   __ANONYMOUS0(type,  line)   ___ANONYMOUS1(type, _anonymous, line)<br>#define   ANONYMOUS(type)   __ANONYMOUS0(type, __LINE__)<br>示例<br>ANONYMOUS(int);<br>
