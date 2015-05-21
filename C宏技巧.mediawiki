@@ -4,4 +4,4 @@
 ## #define _STR(_X_) #_X_
 ## #define STR(_X_) _STR(_X_)
 ## #define _F_LINE_	__FILE__"("STR(__LINE__)") : "
-## #define CMP_MESSAGE(__X__)	__pragma(message(_F_LINE_##__X__))
+## #define CMP_MESSAGE(_X_)	__pragma(message(_F_LINE_##_X_))
