@@ -4,3 +4,4 @@
 ##先运行<br>git commit --amend
 ##然后再puhs
 #gerrit 的 push<br>git push origin HEAD:refs/for/liuyq
+#git查看远程仓库地址<br>git remote -v
