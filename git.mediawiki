@@ -5,3 +5,8 @@
 ##然后再puhs
 #gerrit 的 push<br>git push origin HEAD:refs/for/liuyq
 #git查看远程仓库地址<br>git remote -v
+#备份
+##git clone --mirror $(url}/{repo}
+##pushd ${repo}  
+##git remote update  
+##popd  
