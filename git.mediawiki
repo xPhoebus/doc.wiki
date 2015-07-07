@@ -9,4 +9,5 @@
 ##git clone --mirror $(url}/{repo}
 ##pushd ${repo}  
 ##git remote update  
-##popd  
+##popd
+#首次提交代码<br>git push -u origin master  
