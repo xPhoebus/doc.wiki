@@ -12,3 +12,4 @@
 #[[MS VC]]
 #[[Windows Metro开发]]
 #[[Xcode]]
+#[[erlang]]
