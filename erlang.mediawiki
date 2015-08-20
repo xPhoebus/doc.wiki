@@ -1,1 +1,3 @@
 #[[erlang 列表]]
+#fun
+##A = fun(X) -> X*2 end.
