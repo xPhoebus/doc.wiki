@@ -10,4 +10,6 @@
 ##pushd ${repo}  
 ##git remote update  
 ##popd
-#首次提交代码<br>git push -u origin master  
+#首次提交代码<br>git push -u origin master
+#github desktop 下载代码
+##github-mac://openRepo/<git url>
