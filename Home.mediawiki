@@ -13,3 +13,4 @@
 #[[Windows Metro开发]]
 #[[Xcode]]
 #[[erlang]]
+#[[Python]]
