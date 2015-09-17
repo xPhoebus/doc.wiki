@@ -3,3 +3,4 @@
 #[[Objective-C 的动态提示和技巧 | http://blog.jobbole.com/45963/]]
 #[[知乎关于 OC 逆向 | http://www.zhihu.com/question/20317296/answer/14735312]]
 #[[block]]
+#OSAtomicCompareAndSwap32Barrier
