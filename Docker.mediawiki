@@ -1,13 +1,14 @@
 #列出所有images: docker images
 #在镜像中运行一个命令: docker run <REPOSITORY>[:<tag>] cmd. 例<br>docker run ubuntu:latest echo "Hello world!"
-#ubuntu 中安装gcc
-##apt-get update
-##apt-get install gcc
+#启动交互image:<br>docker run -t -i ubuntu:latest /bin/bash<br>会产生一个id，在交互中产生的修改，比如安装软件，创建目录，在exit后，都不会保存，需要使用commit来提交修改，才会保存到image中
 #在Image中做的修改，都需要commit才能保存
 ##每次进行交互式运行image，都会产生一个id，id做为命令行的提示前缀显示，如<br>root@6b92324fc9c1:<br> 6b92324fc9c1 就是id
-##提前修改<br>docker commit -m 'Install gcc' -a 'Phoebus' 6b92324fc9c1 ubuntu:latest
+##提交修改<br>docker commit -m 'Install gcc' -a 'Phoebus' 6b92324fc9c1 ubuntu:latest
 ### -m 注释
 ### -a 用户信息
 ### 6b92324fc9c1 id
 ### ubuntu : image的REPOSITORY
 ### latest : image的TAG
+#ubuntu 中安装gcc
+##apt-get update
+##apt-get install gcc
