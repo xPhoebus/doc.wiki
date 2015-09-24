@@ -1,2 +1,5 @@
 #列出所有images: docker images
 #在镜像中运行一个命令: docker run <REPOSITORY>[:<tag>] cmd. 例<br>docker run ubuntu:latest echo "Hello world!"
+#ubuntu 中安装gcc
+##apt-get update
+##apt-get install gcc
