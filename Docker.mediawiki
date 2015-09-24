@@ -3,3 +3,11 @@
 #ubuntu 中安装gcc
 ##apt-get update
 ##apt-get install gcc
+#在Image中做的修改，都需要commit才能保存
+##每次进行交互式运行image，都会产生一个id，id做为命令行的提示前缀显示，如<br>root@6b92324fc9c1:<br> 6b92324fc9c1 就是id
+##提前修改<br>docker commit -m 'Install gcc' -a 'Phoebus' 6b92324fc9c1 ubuntu:latest
+### -m 注释
+### -a 用户信息
+### 6b92324fc9c1 id
+### ubuntu : image的REPOSITORY
+### latest : image的TAG
