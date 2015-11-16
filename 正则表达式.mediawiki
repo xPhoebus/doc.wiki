@@ -2,5 +2,5 @@
 #示例
 ##class CIqSUCToMUCHistory : 换成 class CIqSUCToMUCHistory2 :
 ##class[ ]{[^2]+}[ ]\:
-##class \12 :+1: 
+##<pre> class \12 :+1: </pre>
 #[[正则表达示速查表]]
