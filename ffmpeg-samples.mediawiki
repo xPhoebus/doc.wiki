@@ -5,3 +5,7 @@
 ##ffmpeg -i input.mkv -filter_complex [0:v][0:s]overlay[v] -map [v] -map 0:a -acodec libvo_aacenc -ac 2 -ar 48000 -ab 320k output.mp4 
 #音频淡入淡出
 ##ffmpeg -i a.m4a -af "afade=t=in:ss=0:d=3,afade=t=out:st=7:d=3,afade=t=in:st=10:d=3,afade=t=out:st=17:d=3,afade=t=in:st=20:d=3,afade=t=out:st=27:d=3" b.m4a
+##ffmpeg -i a.m4a -af "afade=t=in:st=0:d=30" b.m4a
+###t: type in or out
+###st: start time
+###d: duration
