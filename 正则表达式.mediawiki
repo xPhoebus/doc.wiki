@@ -1,7 +1,6 @@
 #VC IDE 中的正则表达式<br>https://msdn.microsoft.com/zh-cn/library/2k3te2cs.aspx
 #示例
 ##class CIqSUCToMUCHistory : 换成 class CIqSUCToMUCHistory2 :
-##class[ ]{[^2]+}[ ]\:
-##<pre> class \12 :+1: </pre>
+##class[ ]{[^2]+}[ ]\:<br><pre> class \12 :+1: </pre>
 ##grep 统计大小为 G 的文件或目录 sudo du -h -c | grep  '^[ ]*[0-9]\+\.*[0-9]*G'
 #[[正则表达示速查表]]
