@@ -4,3 +4,8 @@
 #[[知乎关于 OC 逆向 | http://www.zhihu.com/question/20317296/answer/14735312]]
 #[[block]]
 #OSAtomicCompareAndSwap32Barrier
+#原子 add 与 sub
+##加操作：OSAtomicAdd**, OSAtomicAdd**Barrier
+##递减操作：OSAtomicDecrement**, OSAtomicDecrement**Barrier
+##递增操作：OSAtomicIncrement**, OSAtomicIncrement**Barrier
+##头文件： #include <libkern/OSAtomic.h>
