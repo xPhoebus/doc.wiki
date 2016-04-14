@@ -10,3 +10,4 @@
 ###st: start time
 ###d: duration
 #3D加字幕<br>ffmpeg -i /Volumes/MDATA/MVs/inputs/木星上行.mkv  -filter:v  "crop=960:1080:0:0,subtitles=/Volumes/MDATA/MVs/inputs/木星上行.srt" -s 1920x1080 -aspect 16:9   -y 木星上行.mp4
+#字幕<br>ffmpeg -i /Volumes/MDATA/MVs/inputs/木星上行.mkv  -filter:v  "subtitles=/Volumes/MDATA/MVs/inputs/木星上行.srt" -s 1920x1080 -aspect 16:9   -y 木星上行.mp4
