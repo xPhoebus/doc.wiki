@@ -6,3 +6,5 @@
 ##修改 express 生成的项目 my app 启动文件，如 app.js
 ##需要引入 fs 与 https 模块<br>var fs = require('fs');<br>var https = require('https');
 ##在创建完 app 后，加下<br>var PORT = 8000;<br>var HOST = 'localhost';server = https.createServer(https_options, app).listen(PORT, HOST);
+##参考:http://www.hacksparrow.com/express-js-https-server-client-example.html
+##[[Express Https Samples]]
