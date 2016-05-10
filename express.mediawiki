@@ -1,0 +1,8 @@
+#支持 HTTPS
+##假设 app 是 my_app
+##在 my_app 下 创建 sslcert 目录
+##sslcert 目录下生成 SSL 认证证书：server.crt 与 server.key
+##证书生成过程：http://blog.csdn.net/babydavic/article/details/8442817
+##修改 express 生成的项目 my app 启动文件，如 app.js
+##需要引入 fs 与 https 模块<br>var fs = require('fs');<br>var https = require('https');
+##在创建完 app 后，加下<br>var PORT = 8000;<br>var HOST = 'localhost';server = https.createServer(https_options, app).listen(PORT, HOST);
