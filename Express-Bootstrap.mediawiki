@@ -11,4 +11,5 @@
 ##js/bootstrap.min.js
 #其中所有的 JavaScript 和 CSS 文件都提供了开发版和产品版,前者是原始的代码,后者 经过压缩,文件名中带有 min。
 #将 img 目录复制到工程 public 目录下,将 bootstrap.css、 bootstrap-responsive.css 复制到 public/stylesheets 中,将 bootstrap.js 复制到 public/javascripts 目 录中。
-#下载 [[jquery.js | http://jquery.com/]]
+#然后下载 [[jquery.js | http://jquery.com/]], 也放入 public/javascripts 目录中。
+#修改 views/layout.ejs
