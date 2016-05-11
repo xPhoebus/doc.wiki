@@ -10,7 +10,11 @@
 ##Express 应用生成器
 ###安装到全局<br>sudo npm install express-generator -g
 ###安装到当前目录，使用 express 生成项目时需要指定路径<br>npm install express-generator
-
+#创建应用
+##express Photo
+##cd Photo
+##安装支持库<br>npm install
+##启动<br>Photo npm start
 #支持 HTTPS
 ##假设 app 是 my_app
 ##在 my_app 下 创建 sslcert 目录
