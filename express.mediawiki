@@ -7,6 +7,9 @@
 ##安装 express
 ###接下来安装 Express 并将其保存到依赖列表中<br>npm install express --save
 ###如果只是临时安装 Express，不想将它添加到依赖列表中，只需略去 --save 参数即可：<br>npm install express
+##Express 应用生成器
+###安装到全局<br>sudo npm install express-generator -g
+###安装到当前目录，使用 express 生成项目时需要指定路径<br>npm install express-generator
 
 #支持 HTTPS
 ##假设 app 是 my_app
