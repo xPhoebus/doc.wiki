@@ -1,3 +1,13 @@
+#安装
+##创建一个空目录，假设是 web/node.js
+##cd web/node.js
+##npm init
+###大部份输入直接回车就可
+###遇到 entry point: (index.js) 时，输入 app.js，修改启动文件 app.js，否则启动文件为 index.js
+##安装 express
+###接下来安装 Express 并将其保存到依赖列表中<br>npm install express --save
+###如果只是临时安装 Express，不想将它添加到依赖列表中，只需略去 --save 参数即可：<br>npm install express
+
 #支持 HTTPS
 ##假设 app 是 my_app
 ##在 my_app 下 创建 sslcert 目录
