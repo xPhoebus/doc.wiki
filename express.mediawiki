@@ -15,6 +15,7 @@
 ##cd Photo
 ##安装支持库<br>npm install
 ##启动<br>Photo npm start
+##测试浏览器中输入<br>http://localhost:3000/
 #支持 HTTPS
 ##假设 app 是 my_app
 ##在 my_app 下 创建 sslcert 目录
