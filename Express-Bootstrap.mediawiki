@@ -1,2 +1,14 @@
 #项目 Photo
-#下载[[Bootstrap | http://getbootstrap.com]]
+#下载 : [[Bootstrap | http://getbootstrap.com]]
+#下载解压后包含下面几个文件
+##css/bootstrap-responsive.css
+##css/bootstrap-responsive.min.css
+##css/bootstrap.css
+##css/bootstrap.min.css
+##img/glyphicons-halflings-white.png
+##img/glyphicons-halflings.png
+##js/bootstrap.js
+##js/bootstrap.min.js
+#其中所有的 JavaScript 和 CSS 文件都提供了开发版和产品版,前者是原始的代码,后者 经过压缩,文件名中带有 min。
+#将 img 目录复制到工程 public 目录下,将 bootstrap.css、 bootstrap-responsive.css 复制到 public/stylesheets 中,将 bootstrap.js 复制到 public/javascripts 目 录中。
+#下载 [[jquery.js | http://jquery.com/]]
