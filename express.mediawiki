@@ -30,7 +30,8 @@
 ###var certificate = fs.readFileSync('sslcert/server.crt');
 ###var credentials = {key: privateKey, cert: certificate};
 ##module.exports = app; 前加上
-####server = https.createServer(credentials, app).listen(3000, 'localhost');
+####server = https.createServer(credentials, app).listen(3000, 'localhost'); //只能在本地访问
+####server = https.createServer(credentials, app).listen(3000, ''); //可以通过其它机器访问
 ##启动<br>node apps.js
 ##测试浏览器中输入<br>https://localhost:3000/
 ##参考:http://www.hacksparrow.com/express-js-https-server-client-example.html
