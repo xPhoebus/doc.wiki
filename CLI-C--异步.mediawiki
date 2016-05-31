@@ -1,0 +1,12 @@
+#简单异步
+<pre>
+#include <ppltasks.h>
+auto task_1 = concurrency::create_async([this]() {
+   // do something
+});
+
+concurrency::create_task(task_1).then([this](concurrency::task<void> task_1) {
+   // finished do something
+} );
+
+</pre>
