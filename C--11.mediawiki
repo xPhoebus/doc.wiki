@@ -1,0 +1,12 @@
+#右值引用:[一个简单的文档](http://www.cnblogs.com/hujian/archive/2012/02/13/2348621.html)
+#Lamada
+<pre>
+#include <functional>
+void call(int r, std::function<void(int reason)> caller)
+{
+    caller(r);
+}
+
+call(3, [=](int reason) {
+} );
+</pre>
