@@ -10,4 +10,20 @@ concurrency::create_task(task_1).then([this](concurrency::task<void> task_1) {
 } );
 
 </pre>
-#dlskjdf
+delegate
+<pre>
+delegate void FinishedDelegate(int reason);
+void TestFinishedDelegate(int n, FinishedDelegate^ finished)
+{
+    if (finished) {
+         finished(n);
+    }
+}
+
+void demo_1()
+{
+    TestFinishedDelegate(1, ref new FinishedDelegate([=](int reason){
+        // do something
+    }));
+}
+</pre>
