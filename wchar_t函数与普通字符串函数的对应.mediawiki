@@ -9,5 +9,9 @@
 | 字符串长度 || strlen || wcslen
 |-
 | dup || strdup || _wcsdup
+|-
+| copy || strncpy_s || wcsncpy_s
+|-
+| copy || strcpy_s || wcscpy_s
 
 |}
