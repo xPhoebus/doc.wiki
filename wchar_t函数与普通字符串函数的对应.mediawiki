@@ -13,5 +13,5 @@
 | copy || strncpy_s || wcsncpy_s
 |-
 | copy || strcpy_s || wcscpy_s
-
+| cop || strcmp || wcscmp
 |}
