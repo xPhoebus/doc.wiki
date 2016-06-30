@@ -5,5 +5,3 @@
 * make
 * make install
 * [cmake 帮助](http://www.cnblogs.com/coderfenghc/archive/2012/06/16/CMake_ch_01.html)
-1. qwqwe
-1. qweqwe
