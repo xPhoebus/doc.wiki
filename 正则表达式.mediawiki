@@ -4,6 +4,5 @@
 ##class[ ]{[^2]+}[ ]\:<br><pre> class \12 :+1: </pre>
 ##=.*\({NWOS_.+}\*\)calloc\(1.*\)<br> = \1_New(1)
 ##grep 统计大小为 G 的文件或目录<br><pre> sudo du -h -c | grep  '^[ ]*[0-9]\+\.*[0-9]*G'</pre>
-##提取 ffmpeg 输出的视频的宽高<br>
-ffmpeg  -i input.mkv 2>&1 | grep -n "\b[0-9]\+x[0-9]\+\b" | sed 's/^.*[ ]\([0-9]\{3,4\}x[0-9]\{3,4\}\).*$/\1/g'
+##提取 ffmpeg 输出的视频的宽高<br>ffmpeg  -i input.mkv 2>&1 | grep -n "\b[0-9]\+x[0-9]\+\b" | sed 's/^.*[ ]\([0-9]\{3,4\}x[0-9]\{3,4\}\).*$/\1/g'
 #[[正则表达示速查表]]
