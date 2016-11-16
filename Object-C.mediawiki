@@ -4,7 +4,7 @@
 #[[知乎关于 OC 逆向 | http://www.zhihu.com/question/20317296/answer/14735312]]
 #[[block]]
 #OSAtomicCompareAndSwap32Barrier
-#判断是编译 oc 还是普通的 c/c++: 通过宏 __OBJC__
+#判断是编译 oc 还是普通的 c/c++: 通过宏 <pre>__OBJC__</pre>
 #原子 add 与 sub
 ##加操作：OSAtomicAdd**, OSAtomicAdd**Barrier
 ##递减操作：OSAtomicDecrement**, OSAtomicDecrement**Barrier
