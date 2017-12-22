@@ -1,8 +1,8 @@
 #linux下SVN忽略文件/文件夹的方法
 ## cd到temp所在的目录下：
 ## svn propedit svn:ignore .<br>注意：请别漏掉最后的点（.表示当前目录），如果报错请看下面
+## svn propedit svn:global-ignores .<br>注意：请别漏掉最后的点（.表示当前目录），如果报错请看下面
 
 3. 打开的文件就是忽略列表文件了（默认是空的），每一行是一项，在该文件中输入temp，保存退出
 
 4. svn st查看状态，temp的?状态已经消除了
-
